@@ -57,4 +57,6 @@ Future Improvements
 - Deploy with Streamlit or Flask for real-time predictions
 
 Author
-Arjun – [GitHub Profile](https://github.com/your-profile)
+Piyush Nerkar 
+Git Hub Repo
+https://github.com/piyushnerkar/Customer_Churn_Prediction.git
